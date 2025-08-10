@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Mapack</id>
+    <version>5.0.0</version>
+    <authors>Mapack</authors>
+    <owners>Mapack</owners>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <readme>readme.md</readme>
+    <projectUrl>https://boonorg.com/</projectUrl>
+    <description>Mapack</description>
+    <copyright>Copyright © 2022</copyright>
+    <tags>Mapack</tags>
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="../../Output/Mapack.pdb" target="lib/net8.0/Mapack.pdb" />
+    <file src="../../Output/Mapack.dll" target="lib/net8.0/Mapack.dll" />
+	  <!-- -->
+    <file src="./README.md" target="readme.md" />
+  </files>
+</package>

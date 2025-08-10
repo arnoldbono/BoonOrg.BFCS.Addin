@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <AppDesignerFolder>Properties</AppDesignerFolder>
+        <RootNamespace>Bfcs.MathOperations.Addin</RootNamespace>
+        <AssemblyName>Bfcs.MathOperations.Addin</AssemblyName>
+		<TargetFrameworks>net8.0</TargetFrameworks>
+   	</PropertyGroup>
+  	<PropertyGroup>
+		<Company>Roland Boon</Company>
+		<Copyright>Copyright © 2022</Copyright>
+		<Description>Addin for mathematical operations used to draw bifurcations.</Description>
+		<NeutralLanguage>en</NeutralLanguage>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<VersionPrefix>1.1.0</VersionPrefix>
+		<FileVersion>1.1.0.0</FileVersion>
+		<AssemblyVersion>1.1.0.0</AssemblyVersion>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="BoonOrg.Core" />
+	</ItemGroup>
+	<ItemGroup>
+        <ProjectReference Include="..\Bfcs.MathOperations.Domain\Bfcs.MathOperations.Domain.csproj" />
+        <ProjectReference Include="..\Bfcs.MathOperations.Interfaces\Bfcs.MathOperations.Interfaces.csproj" />
+        <ProjectReference Include="..\Bfcs.MathOperations.Logic\Bfcs.MathOperations.Logic.csproj" />
+    </ItemGroup>
+</Project>

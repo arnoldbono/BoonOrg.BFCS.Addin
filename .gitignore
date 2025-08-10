@@ -1,0 +1,13 @@
+msbuild.log
+Output/
+*/obj/
+*/bin/
+Vendor/mapack/Source/bin/
+Vendor/mapack/Source/obj/
+.DS_Store
+Core/obj/
+*.nupkg
+obj/
+bin/
+.vscode/
+.vs/

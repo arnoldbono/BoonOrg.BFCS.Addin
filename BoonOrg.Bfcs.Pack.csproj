@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <NuspecFile>BoonOrg.Bfcs.nuspec</NuspecFile>
+    <PackageId>BoonOrg.Bfcs</PackageId>
+    <Version>1.6.0</Version>
+    <Authors>Roland Boon</Authors>
+    <Description>Packaging project for BoonOrg.Bfcs using a nuspec file.</Description>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+</Project>

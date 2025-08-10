@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <AppDesignerFolder>Properties</AppDesignerFolder>
+        <RootNamespace>Bfcs.MathObjects.Storage</RootNamespace>
+        <AssemblyName>Bfcs.MathObjects.Storage</AssemblyName>
+		<TargetFrameworks>net8.0</TargetFrameworks>
+   	</PropertyGroup>
+  	<PropertyGroup>
+		<Company>Roland Boon</Company>
+		<Copyright>Copyright © 2022</Copyright>
+		<Description>Logic of mathematical objects used to draw bifurcations.</Description>
+		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
+		<NeutralLanguage>en</NeutralLanguage>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<VersionPrefix>1.1.0</VersionPrefix>
+		<FileVersion>1.1.0.0</FileVersion>
+		<AssemblyVersion>1.1.0.0</AssemblyVersion>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="BoonOrg.Core" />
+	</ItemGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\Bfcs.MathObjects.Interfaces\Bfcs.MathObjects.Interfaces.csproj" />
+	</ItemGroup>
+</Project>

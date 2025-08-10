@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>BoonOrg.Bfcs</id>
+    <version>1.6.0</version>
+    <authors>Roland Boon</authors>
+    <owners>BoonOrg</owners>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <readme>README.md</readme>
+    <projectUrl>https://boonorg.com/</projectUrl>
+    <description>BoonOrg.Core</description>
+    <copyright>Copyright © Roland Boon</copyright>
+    <tags>BoonOrg</tags>
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="BoonOrg.Core" version="[1.7.0, )" exclude="Build, Analyzers" />
+        <dependency id="Mapack" version="[5.0.0, )" exclude="Build, Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="Output/Bfcs.Expressions.Addin.dll" target="lib\net8.0\Bfcs.Expressions.Addin.dll" />
+    <file src="Output/Bfcs.Expressions.Addin.pdb" target="lib\net8.0\Bfcs.Expressions.Addin.pdb" />
+    <file src="Output/Bfcs.Expressions.Domain.dll" target="lib\net8.0\Bfcs.Expressions.Domain.dll" />
+    <file src="Output/Bfcs.Expressions.Domain.pdb" target="lib\net8.0\Bfcs.Expressions.Domain.pdb" />
+    <file src="Output/Bfcs.Expressions.Interfaces.dll" target="lib\net8.0\Bfcs.Expressions.Interfaces.dll" />
+    <file src="Output/Bfcs.Expressions.Interfaces.pdb" target="lib\net8.0\Bfcs.Expressions.Interfaces.pdb" />
+    <file src="Output/Bfcs.Expressions.Storage.dll" target="lib\net8.0\Bfcs.Expressions.Storage.dll" />
+    <file src="Output/Bfcs.Expressions.Storage.pdb" target="lib\net8.0\Bfcs.Expressions.Storage.pdb" />
+	  <!-- -->
+    <file src="Output/Bfcs.MathObjects.Addin.dll" target="lib\net8.0\Bfcs.MathObjects.Addin.dll" />
+    <file src="Output/Bfcs.MathObjects.Addin.pdb" target="lib\net8.0\Bfcs.MathObjects.Addin.pdb" />
+    <file src="Output/Bfcs.MathObjects.Domain.dll" target="lib\net8.0\Bfcs.MathObjects.Domain.dll" />
+    <file src="Output/Bfcs.MathObjects.Domain.pdb" target="lib\net8.0\Bfcs.MathObjects.Domain.pdb" />
+    <file src="Output/Bfcs.MathObjects.Interfaces.dll" target="lib\net8.0\Bfcs.MathObjects.Interfaces.dll" />
+    <file src="Output/Bfcs.MathObjects.Interfaces.pdb" target="lib\net8.0\Bfcs.MathObjects.Interfaces.pdb" />
+    <file src="Output/Bfcs.MathObjects.Storage.dll" target="lib\net8.0\Bfcs.MathObjects.Storage.dll" />
+    <file src="Output/Bfcs.MathObjects.Storage.pdb" target="lib\net8.0\Bfcs.MathObjects.Storage.pdb" />
+	  <!-- -->
+    <file src="Output/Bfcs.MathOperations.Addin.dll" target="lib\net8.0\Bfcs.MathOperations.Addin.dll" />
+    <file src="Output/Bfcs.MathOperations.Addin.pdb" target="lib\net8.0\Bfcs.MathOperations.Addin.pdb" />
+    <file src="Output/Bfcs.MathOperations.Domain.dll" target="lib\net8.0\Bfcs.MathOperations.Domain.dll" />
+    <file src="Output/Bfcs.MathOperations.Domain.pdb" target="lib\net8.0\Bfcs.MathOperations.Domain.pdb" />
+    <file src="Output/Bfcs.MathOperations.Interfaces.dll" target="lib\net8.0\Bfcs.MathOperations.Interfaces.dll" />
+    <file src="Output/Bfcs.MathOperations.Interfaces.pdb" target="lib\net8.0\Bfcs.MathOperations.Interfaces.pdb" />
+    <file src="Output/Bfcs.MathOperations.Logic.dll" target="lib\net8.0\Bfcs.MathOperations.Logic.dll" />
+    <file src="Output/Bfcs.MathOperations.Logic.pdb" target="lib\net8.0\Bfcs.MathOperations.Logic.pdb" />
+	  <!-- -->
+    <file src="README.md" target="README.md" />
+  </files>
+</package>

@@ -1,0 +1,363 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build Mapack",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Vendor/mapack/Source/Mapack.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-f:net8.0",
+        "-o",
+        "${workspaceFolder}/Output"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": []
+    },
+    {
+      "label": "delete LocalPackage Mapack",
+      "type": "shell",
+      "command": "rm",
+      "args": [
+        "-f",
+        "${workspaceFolder}/../BoonOrg/LocalPackages/Mapack.5.0.0.nupkg"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "repack Mapack",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "pack",
+        "${workspaceFolder}/Vendor/mapack/Mapack.Pack.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/../BoonOrg/LocalPackages"
+      ],
+      "problemMatcher": [],
+      "dependsOn": [
+        "delete LocalPackage Mapack",
+        "build Mapack"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathObjects.Interfaces",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathObjects.Interfaces/Bfcs.MathObjects.Interfaces.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "repack Mapack"
+      ]
+    },
+    {
+      "label": "build Bfcs.Expressions.Interfaces",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.Expressions.Interfaces/Bfcs.Expressions.Interfaces.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "repack Mapack",
+        "build Bfcs.MathObjects.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathOperations.Interfaces",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathOperations.Interfaces/Bfcs.MathOperations.Interfaces.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "repack Mapack",
+        "build Bfcs.MathObjects.Interfaces",
+        "build Bfcs.Expressions.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathObjects.Domain",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathObjects.Domain/Bfcs.MathObjects.Domain.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.MathObjects.Interfaces",
+        "build Bfcs.MathOperations.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathObjects.Storage",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathObjects.Storage/Bfcs.MathObjects.Storage.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.MathObjects.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathObjects.Addin",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathObjects.Addin/Bfcs.MathObjects.Addin.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.MathObjects.Interfaces",
+        "build Bfcs.MathObjects.Domain",
+        "build Bfcs.MathObjects.Storage"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathOperations.Domain",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathOperations.Domain/Bfcs.MathOperations.Domain.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.MathOperations.Interfaces",
+        "build Bfcs.Expressions.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathOperations.Logic",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathOperations.Logic/Bfcs.MathOperations.Logic.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.MathOperations.Interfaces",
+        "build Bfcs.MathObjects.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.MathOperations.Addin",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.MathOperations.Addin/Bfcs.MathOperations.Addin.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.MathOperations.Interfaces",
+        "build Bfcs.MathOperations.Domain",
+        "build Bfcs.MathOperations.Logic"
+      ]
+    },
+    {
+      "label": "build Bfcs.Expressions.Domain",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.Expressions.Domain/Bfcs.Expressions.Domain.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.Expressions.Interfaces",
+        "build Bfcs.MathObjects.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.Expressions.Storage",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.Expressions.Storage/Bfcs.Expressions.Storage.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.Expressions.Interfaces"
+      ]
+    },
+    {
+      "label": "build Bfcs.Expressions.UnitTests",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.Expressions.UnitTests/Bfcs.Expressions.UnitTests.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.Expressions.Interfaces",
+        "build Bfcs.Expressions.Domain"
+      ]
+    },
+    {
+      "label": "build Bfcs.Expressions.Addin",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/Bfcs.Expressions.Addin/Bfcs.Expressions.Addin.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/Output",
+        "-f:net8.0"
+      ],
+      "problemMatcher": "$msCompile",
+      "dependsOn": [
+        "build Bfcs.Expressions.Interfaces",
+        "build Bfcs.Expressions.Domain",
+        "build Bfcs.Expressions.Storage",
+        "build Bfcs.Expressions.UnitTests"
+      ]
+    },
+    {
+      "label": "build Bfcs",
+      "problemMatcher": [],
+      "dependsOn": [
+        "build Bfcs.Expressions.Addin",
+        "build Bfcs.MathObjects.Addin",
+        "build Bfcs.MathOperations.Addin"
+      ]
+    },
+    {
+      "label": "delete LocalPackage BoonOrg.Bfcs",
+      "type": "shell",
+      "command": "rm",
+      "args": [
+        "-f",
+        "${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Bfcs.1.6.0.nupkg"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "repack BoonOrg.Bfcs",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "pack",
+        "${workspaceFolder}/BoonOrg.Bfcs.Pack.csproj",
+        "-c",
+        "Debug",
+        "-p:Platform=arm64",
+        "-o",
+        "${workspaceFolder}/../BoonOrg/LocalPackages"
+      ],
+      "problemMatcher": [],
+      "dependsOn": [
+        "delete LocalPackage BoonOrg.Bfcs",
+        "repack Mapack",
+        "build Bfcs"
+      ]
+    },
+    {
+      "label": "build",
+      "dependsOn": [
+        "repack Mapack",
+        "repack BoonOrg.Bfcs"
+      ],
+      "problemMatcher": []
+    }
+  ],
+  "options": {
+    "continueOnError": "false"
+  }
+}

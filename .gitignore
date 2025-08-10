@@ -9,5 +9,4 @@ Core/obj/
 *.nupkg
 obj/
 bin/
-.vscode/
 .vs/

@@ -20,32 +20,32 @@
     </dependencies>
   </metadata>
   <files>
-    <file src="Output/Bfcs.Expressions.Addin.dll" target="lib\net8.0\Bfcs.Expressions.Addin.dll" />
-    <file src="Output/Bfcs.Expressions.Addin.pdb" target="lib\net8.0\Bfcs.Expressions.Addin.pdb" />
-    <file src="Output/Bfcs.Expressions.Domain.dll" target="lib\net8.0\Bfcs.Expressions.Domain.dll" />
-    <file src="Output/Bfcs.Expressions.Domain.pdb" target="lib\net8.0\Bfcs.Expressions.Domain.pdb" />
-    <file src="Output/Bfcs.Expressions.Interfaces.dll" target="lib\net8.0\Bfcs.Expressions.Interfaces.dll" />
-    <file src="Output/Bfcs.Expressions.Interfaces.pdb" target="lib\net8.0\Bfcs.Expressions.Interfaces.pdb" />
-    <file src="Output/Bfcs.Expressions.Storage.dll" target="lib\net8.0\Bfcs.Expressions.Storage.dll" />
-    <file src="Output/Bfcs.Expressions.Storage.pdb" target="lib\net8.0\Bfcs.Expressions.Storage.pdb" />
+    <file src="Bfcs.Expressions.Addin/bin/x64/Debug/net8.0/Bfcs.Expressions.Addin.dll" target="lib\net8.0\Bfcs.Expressions.Addin.dll" />
+    <file src="Bfcs.Expressions.Addin/bin/x64/Debug/net8.0/Bfcs.Expressions.Addin.pdb" target="lib\net8.0\Bfcs.Expressions.Addin.pdb" />
+    <file src="Bfcs.Expressions.Domain/bin/x64/Debug/net8.0/Bfcs.Expressions.Domain.dll" target="lib\net8.0\Bfcs.Expressions.Domain.dll" />
+    <file src="Bfcs.Expressions.Domain/bin/x64/Debug/net8.0/Bfcs.Expressions.Domain.pdb" target="lib\net8.0\Bfcs.Expressions.Domain.pdb" />
+    <file src="Bfcs.Expressions.Interfaces/bin/x64/Debug/net8.0/Bfcs.Expressions.Interfaces.dll" target="lib\net8.0\Bfcs.Expressions.Interfaces.dll" />
+    <file src="Bfcs.Expressions.Interfaces/bin/x64/Debug/net8.0/Bfcs.Expressions.Interfaces.pdb" target="lib\net8.0\Bfcs.Expressions.Interfaces.pdb" />
+    <file src="Bfcs.Expressions.Storage/bin/x64/Debug/net8.0/Bfcs.Expressions.Storage.dll" target="lib\net8.0\Bfcs.Expressions.Storage.dll" />
+    <file src="Bfcs.Expressions.Storage/bin/x64/Debug/net8.0/Bfcs.Expressions.Storage.pdb" target="lib\net8.0\Bfcs.Expressions.Storage.pdb" />
 	  <!-- -->
-    <file src="Output/Bfcs.MathObjects.Addin.dll" target="lib\net8.0\Bfcs.MathObjects.Addin.dll" />
-    <file src="Output/Bfcs.MathObjects.Addin.pdb" target="lib\net8.0\Bfcs.MathObjects.Addin.pdb" />
-    <file src="Output/Bfcs.MathObjects.Domain.dll" target="lib\net8.0\Bfcs.MathObjects.Domain.dll" />
-    <file src="Output/Bfcs.MathObjects.Domain.pdb" target="lib\net8.0\Bfcs.MathObjects.Domain.pdb" />
-    <file src="Output/Bfcs.MathObjects.Interfaces.dll" target="lib\net8.0\Bfcs.MathObjects.Interfaces.dll" />
-    <file src="Output/Bfcs.MathObjects.Interfaces.pdb" target="lib\net8.0\Bfcs.MathObjects.Interfaces.pdb" />
-    <file src="Output/Bfcs.MathObjects.Storage.dll" target="lib\net8.0\Bfcs.MathObjects.Storage.dll" />
-    <file src="Output/Bfcs.MathObjects.Storage.pdb" target="lib\net8.0\Bfcs.MathObjects.Storage.pdb" />
+    <file src="Bfcs.MathObjects.Addin/bin/x64/Debug/net8.0/Bfcs.MathObjects.Addin.dll" target="lib\net8.0\Bfcs.MathObjects.Addin.dll" />
+    <file src="Bfcs.MathObjects.Addin/bin/x64/Debug/net8.0/Bfcs.MathObjects.Addin.pdb" target="lib\net8.0\Bfcs.MathObjects.Addin.pdb" />
+    <file src="Bfcs.MathObjects.Domain/bin/x64/Debug/net8.0/Bfcs.MathObjects.Domain.dll" target="lib\net8.0\Bfcs.MathObjects.Domain.dll" />
+    <file src="Bfcs.MathObjects.Domain/bin/x64/Debug/net8.0/Bfcs.MathObjects.Domain.pdb" target="lib\net8.0\Bfcs.MathObjects.Domain.pdb" />
+    <file src="Bfcs.MathObjects.Interfaces/bin/x64/Debug/net8.0/Bfcs.MathObjects.Interfaces.dll" target="lib\net8.0\Bfcs.MathObjects.Interfaces.dll" />
+    <file src="Bfcs.MathObjects.Interfaces/bin/x64/Debug/net8.0/Bfcs.MathObjects.Interfaces.pdb" target="lib\net8.0\Bfcs.MathObjects.Interfaces.pdb" />
+    <file src="Bfcs.MathObjects.Storage/bin/x64/Debug/net8.0/Bfcs.MathObjects.Storage.dll" target="lib\net8.0\Bfcs.MathObjects.Storage.dll" />
+    <file src="Bfcs.MathObjects.Storage/bin/x64/Debug/net8.0/Bfcs.MathObjects.Storage.pdb" target="lib\net8.0\Bfcs.MathObjects.Storage.pdb" />
 	  <!-- -->
-    <file src="Output/Bfcs.MathOperations.Addin.dll" target="lib\net8.0\Bfcs.MathOperations.Addin.dll" />
-    <file src="Output/Bfcs.MathOperations.Addin.pdb" target="lib\net8.0\Bfcs.MathOperations.Addin.pdb" />
-    <file src="Output/Bfcs.MathOperations.Domain.dll" target="lib\net8.0\Bfcs.MathOperations.Domain.dll" />
-    <file src="Output/Bfcs.MathOperations.Domain.pdb" target="lib\net8.0\Bfcs.MathOperations.Domain.pdb" />
-    <file src="Output/Bfcs.MathOperations.Interfaces.dll" target="lib\net8.0\Bfcs.MathOperations.Interfaces.dll" />
-    <file src="Output/Bfcs.MathOperations.Interfaces.pdb" target="lib\net8.0\Bfcs.MathOperations.Interfaces.pdb" />
-    <file src="Output/Bfcs.MathOperations.Logic.dll" target="lib\net8.0\Bfcs.MathOperations.Logic.dll" />
-    <file src="Output/Bfcs.MathOperations.Logic.pdb" target="lib\net8.0\Bfcs.MathOperations.Logic.pdb" />
+    <file src="Bfcs.MathOperations.Addin/bin/x64/Debug/net8.0/Bfcs.MathOperations.Addin.dll" target="lib\net8.0\Bfcs.MathOperations.Addin.dll" />
+    <file src="Bfcs.MathOperations.Addin/bin/x64/Debug/net8.0/Bfcs.MathOperations.Addin.pdb" target="lib\net8.0\Bfcs.MathOperations.Addin.pdb" />
+    <file src="Bfcs.MathOperations.Domain/bin/x64/Debug/net8.0/Bfcs.MathOperations.Domain.dll" target="lib\net8.0\Bfcs.MathOperations.Domain.dll" />
+    <file src="Bfcs.MathOperations.Domain/bin/x64/Debug/net8.0/Bfcs.MathOperations.Domain.pdb" target="lib\net8.0\Bfcs.MathOperations.Domain.pdb" />
+    <file src="Bfcs.MathOperations.Interfaces/bin/x64/Debug/net8.0/Bfcs.MathOperations.Interfaces.dll" target="lib\net8.0\Bfcs.MathOperations.Interfaces.dll" />
+    <file src="Bfcs.MathOperations.Interfaces/bin/x64/Debug/net8.0/Bfcs.MathOperations.Interfaces.pdb" target="lib\net8.0\Bfcs.MathOperations.Interfaces.pdb" />
+    <file src="Bfcs.MathOperations.Logic/bin/x64/Debug/net8.0/Bfcs.MathOperations.Logic.dll" target="lib\net8.0\Bfcs.MathOperations.Logic.dll" />
+    <file src="Bfcs.MathOperations.Logic/bin/x64/Debug/net8.0/Bfcs.MathOperations.Logic.pdb" target="lib\net8.0\Bfcs.MathOperations.Logic.pdb" />
 	  <!-- -->
     <file src="README.md" target="README.md" />
   </files>

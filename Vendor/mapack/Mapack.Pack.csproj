@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <NuspecFile>Mapack.nuspec</NuspecFile>
-    <PackageId>BoonOrg.Core</PackageId>
+    <PackageId>Mapack</PackageId>
     <Version>5.0.0</Version>
     <Authors>Roland Boon</Authors>
     <Description>Packaging project for Mapack using a nuspec file.</Description>

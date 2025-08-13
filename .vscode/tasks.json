@@ -10,7 +10,7 @@
         "${workspaceFolder}/Vendor/mapack/Source/Mapack.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -18,11 +18,14 @@
     },
     {
       "label": "delete LocalPackage Mapack",
-      "type": "shell",
-      "command": "rm",
+      "command": "cmd",
+      "type": "process",
       "args": [
-        "-f",
-        "${workspaceFolder}/../BoonOrg/LocalPackages/Mapack.5.0.0.nupkg"
+        "/c",
+        "${workspaceFolder}/../BoonOrg/DeletePackage.bat",
+        "Mapack",
+        "5.0.0",
+        "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],
       "problemMatcher": []
     },
@@ -35,9 +38,9 @@
         "${workspaceFolder}/Vendor/mapack/Mapack.Pack.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-o",
-        "${workspaceFolder}/../../BoonOrg/LocalPackages"
+        "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],
       "problemMatcher": [],
       "dependsOn": [
@@ -54,7 +57,7 @@
         "${workspaceFolder}/Bfcs.MathObjects.Interfaces/Bfcs.MathObjects.Interfaces.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -71,7 +74,7 @@
         "${workspaceFolder}/Bfcs.Expressions.Interfaces/Bfcs.Expressions.Interfaces.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -89,7 +92,7 @@
         "${workspaceFolder}/Bfcs.MathOperations.Interfaces/Bfcs.MathOperations.Interfaces.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -108,7 +111,7 @@
         "${workspaceFolder}/Bfcs.MathObjects.Domain/Bfcs.MathObjects.Domain.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -126,7 +129,7 @@
         "${workspaceFolder}/Bfcs.MathObjects.Storage/Bfcs.MathObjects.Storage.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -143,7 +146,7 @@
         "${workspaceFolder}/Bfcs.MathObjects.Addin/Bfcs.MathObjects.Addin.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -162,7 +165,7 @@
         "${workspaceFolder}/Bfcs.MathOperations.Domain/Bfcs.MathOperations.Domain.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -180,7 +183,7 @@
         "${workspaceFolder}/Bfcs.MathOperations.Logic/Bfcs.MathOperations.Logic.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -198,7 +201,7 @@
         "${workspaceFolder}/Bfcs.MathOperations.Addin/Bfcs.MathOperations.Addin.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -217,7 +220,7 @@
         "${workspaceFolder}/Bfcs.Expressions.Domain/Bfcs.Expressions.Domain.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -235,7 +238,7 @@
         "${workspaceFolder}/Bfcs.Expressions.Storage/Bfcs.Expressions.Storage.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -252,7 +255,7 @@
         "${workspaceFolder}/Bfcs.Expressions.UnitTests/Bfcs.Expressions.UnitTests.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -270,7 +273,7 @@
         "${workspaceFolder}/Bfcs.Expressions.Addin/Bfcs.Expressions.Addin.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-f:net8.0"
       ],
       "problemMatcher": "$msCompile",
@@ -292,11 +295,14 @@
     },
     {
       "label": "delete LocalPackage BoonOrg.Bfcs",
-      "type": "shell",
-      "command": "rm",
+      "command": "cmd",
+      "type": "process",
       "args": [
-        "-f",
-        "${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Bfcs.1.6.0.nupkg"
+        "/c",
+        "${workspaceFolder}/../BoonOrg/DeletePackage.bat",
+        "BoonOrg.Bfcs",
+        "1.6.0",
+        "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],
       "problemMatcher": []
     },
@@ -309,7 +315,7 @@
         "${workspaceFolder}/BoonOrg.Bfcs.Pack.csproj",
         "-c",
         "Debug",
-        "-p:Platform=arm64",
+        "-p:Platform=x64",
         "-o",
         "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],

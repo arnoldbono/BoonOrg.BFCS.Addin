@@ -25,7 +25,7 @@
         "${workspaceFolder}/../BoonOrg/DeletePackage.bat",
         "Mapack",
         "5.0.0",
-        "${workspaceFolder}/../../BoonOrg/LocalPackages"
+        "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],
       "problemMatcher": []
     },
@@ -40,7 +40,7 @@
         "Debug",
         "-p:Platform=x64",
         "-o",
-        "${workspaceFolder}/../../BoonOrg/LocalPackages"
+        "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],
       "problemMatcher": [],
       "dependsOn": [

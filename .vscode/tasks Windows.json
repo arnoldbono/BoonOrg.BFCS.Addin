@@ -40,7 +40,7 @@
         "Debug",
         "-p:Platform=x64",
         "-o",
-        "${workspaceFolder}/../BoonOrg/LocalPackages"
+        "${workspaceFolder}/../../BoonOrg/LocalPackages"
       ],
       "problemMatcher": [],
       "dependsOn": [

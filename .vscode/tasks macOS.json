@@ -37,7 +37,7 @@
         "Debug",
         "-p:Platform=arm64",
         "-o",
-        "${workspaceFolder}/../BoonOrg/LocalPackages"
+        "${workspaceFolder}/../../BoonOrg/LocalPackages"
       ],
       "problemMatcher": [],
       "dependsOn": [

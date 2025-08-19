@@ -306,7 +306,7 @@
       "type": "process",
       "args": [
         "pack",
-        "${workspaceFolder}/BoonOrg.Bfcs.Pack.csproj",
+        "${workspaceFolder}/pack/BoonOrg.Bfcs.Pack.csproj",
         "-c",
         "Debug",
         "-p:Platform=arm64",

@@ -22,6 +22,6 @@
 		<PackageReference Include="BoonOrg.Core" />
 	</ItemGroup>
 	<ItemGroup>
-	  <ProjectReference Include="..\Bfcs.Expressions.Interfaces\Bfcs.Expressions.Interfaces.csproj" />
+	  <ProjectReference Include="../Bfcs.Expressions.Interfaces/Bfcs.Expressions.Interfaces.csproj" />
 	</ItemGroup>
 </Project>

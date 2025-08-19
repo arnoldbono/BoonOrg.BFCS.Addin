@@ -23,7 +23,7 @@
 		<PackageReference Include="Mapack" />
 	</ItemGroup>
 	<ItemGroup>
-        <ProjectReference Include="..\Bfcs.MathObjects.Interfaces\Bfcs.MathObjects.Interfaces.csproj" />
-        <ProjectReference Include="..\Bfcs.MathOperations.Interfaces\Bfcs.MathOperations.Interfaces.csproj" />
+        <ProjectReference Include="../Bfcs.MathObjects.Interfaces/Bfcs.MathObjects.Interfaces.csproj" />
+        <ProjectReference Include="../Bfcs.MathOperations.Interfaces/Bfcs.MathOperations.Interfaces.csproj" />
     </ItemGroup>
 </Project>

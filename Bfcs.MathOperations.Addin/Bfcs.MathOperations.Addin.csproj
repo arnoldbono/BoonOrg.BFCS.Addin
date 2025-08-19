@@ -21,8 +21,8 @@
 		<PackageReference Include="BoonOrg.Core" />
 	</ItemGroup>
 	<ItemGroup>
-        <ProjectReference Include="..\Bfcs.MathOperations.Domain\Bfcs.MathOperations.Domain.csproj" />
-        <ProjectReference Include="..\Bfcs.MathOperations.Interfaces\Bfcs.MathOperations.Interfaces.csproj" />
-        <ProjectReference Include="..\Bfcs.MathOperations.Logic\Bfcs.MathOperations.Logic.csproj" />
+        <ProjectReference Include="../Bfcs.MathOperations.Domain/Bfcs.MathOperations.Domain.csproj" />
+        <ProjectReference Include="../Bfcs.MathOperations.Interfaces/Bfcs.MathOperations.Interfaces.csproj" />
+        <ProjectReference Include="../Bfcs.MathOperations.Logic/Bfcs.MathOperations.Logic.csproj" />
     </ItemGroup>
 </Project>

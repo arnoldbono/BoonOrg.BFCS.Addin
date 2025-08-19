@@ -21,8 +21,8 @@
 		<PackageReference Include="BoonOrg.Core" />
 	</ItemGroup>
     <ItemGroup>
-        <ProjectReference Include="..\Bfcs.Expressions.Domain\Bfcs.Expressions.Domain.csproj" />
-        <ProjectReference Include="..\Bfcs.Expressions.Interfaces\Bfcs.Expressions.Interfaces.csproj" />
-		<ProjectReference Include="..\Bfcs.Expressions.Storage\Bfcs.Expressions.Storage.csproj" />
+        <ProjectReference Include="../Bfcs.Expressions.Domain/Bfcs.Expressions.Domain.csproj" />
+        <ProjectReference Include="../Bfcs.Expressions.Interfaces/Bfcs.Expressions.Interfaces.csproj" />
+		<ProjectReference Include="../Bfcs.Expressions.Storage/Bfcs.Expressions.Storage.csproj" />
 	</ItemGroup>
 </Project>

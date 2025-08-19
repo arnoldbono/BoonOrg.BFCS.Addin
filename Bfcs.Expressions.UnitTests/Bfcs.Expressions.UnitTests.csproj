@@ -34,10 +34,10 @@
 		<PackageReference Include="BoonOrg.Core" />
 	</ItemGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\Bfcs.MathObjects.Interfaces\Bfcs.MathObjects.Interfaces.csproj" />
+		<ProjectReference Include="../Bfcs.MathObjects.Interfaces/Bfcs.MathObjects.Interfaces.csproj" />
 	</ItemGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\Bfcs.Expressions.Domain\Bfcs.Expressions.Domain.csproj" />
-		<ProjectReference Include="..\Bfcs.Expressions.Interfaces\Bfcs.Expressions.Interfaces.csproj" />
+		<ProjectReference Include="../Bfcs.Expressions.Domain/Bfcs.Expressions.Domain.csproj" />
+		<ProjectReference Include="../Bfcs.Expressions.Interfaces/Bfcs.Expressions.Interfaces.csproj" />
 	</ItemGroup>
 </Project>

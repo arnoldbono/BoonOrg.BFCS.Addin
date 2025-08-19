@@ -22,9 +22,9 @@
 		<PackageReference Include="BoonOrg.Core" />
 	</ItemGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\Bfcs.Expressions.Interfaces\Bfcs.Expressions.Interfaces.csproj" />
+		<ProjectReference Include="../Bfcs.Expressions.Interfaces/Bfcs.Expressions.Interfaces.csproj" />
 	</ItemGroup>
 	<ItemGroup>
-		<ProjectReference Include="..\Bfcs.MathOperations.Interfaces\Bfcs.MathOperations.Interfaces.csproj" />
+		<ProjectReference Include="../Bfcs.MathOperations.Interfaces/Bfcs.MathOperations.Interfaces.csproj" />
 	</ItemGroup>
 </Project>

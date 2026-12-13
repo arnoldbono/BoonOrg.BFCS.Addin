@@ -1,16 +1,16 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <OutputType>Library</OutputType>
         <AppDesignerFolder>Properties</AppDesignerFolder>
         <RootNamespace>Bfcs.MathOperations.Logic</RootNamespace>
         <AssemblyName>Bfcs.MathOperations.Logic</AssemblyName>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
    		<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
     </PropertyGroup>
   	<PropertyGroup>
 		<Company>Roland Boon</Company>
-		<Copyright>Copyright © 2022</Copyright>
+		<Copyright>Copyright � 2022</Copyright>
 		<Description>Logic for mathematical operations used to draw bifurcations.</Description>
 		<NeutralLanguage>en</NeutralLanguage>
 		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>

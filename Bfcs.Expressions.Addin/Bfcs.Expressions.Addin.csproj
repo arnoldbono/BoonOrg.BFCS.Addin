@@ -1,15 +1,15 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <OutputType>Library</OutputType>
         <AppDesignerFolder>Properties</AppDesignerFolder>
         <RootNamespace>Bfcs.Expressions.Addin</RootNamespace>
         <AssemblyName>Bfcs.Expressions.Addin</AssemblyName>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
     </PropertyGroup>
   	<PropertyGroup>
 		<Company>Roland Boon</Company>
-		<Copyright>Copyright © 2022</Copyright>
+		<Copyright>Copyright � 2022</Copyright>
 		<Description>Addin for mathematical expressions used to draw bifurcations.</Description>
 		<NeutralLanguage>en</NeutralLanguage>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>

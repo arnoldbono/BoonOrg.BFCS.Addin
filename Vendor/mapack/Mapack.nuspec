@@ -13,13 +13,14 @@
     <copyright>Copyright © 2022</copyright>
     <tags>Mapack</tags>
     <dependencies>
-      <group targetFramework="net8.0" />
+      <group targetFramework="net11.0" />
     </dependencies>
   </metadata>
   <files>
-    <file src="Source/bin/$platform$/Debug/net8.0/Mapack.pdb" target="lib/net8.0/Mapack.pdb" />
-    <file src="Source/bin/$platform$/Debug/net8.0/Mapack.dll" target="lib/net8.0/Mapack.dll" />
+    <file src="Source/bin/$platform$/Debug/net11.0/Mapack.pdb" target="lib/net11.0/Mapack.pdb" />
+    <file src="Source/bin/$platform$/Debug/net11.0/Mapack.dll" target="lib/net11.0/Mapack.dll" />
 	  <!-- -->
     <file src="./README.md" target="readme.md" />
   </files>
 </package>
+

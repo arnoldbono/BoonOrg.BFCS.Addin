@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<OutputType>Library</OutputType>
@@ -9,11 +9,11 @@
 		<VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">15.0</VisualStudioVersion>
 		<VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
 		<TestProjectType>UnitTest</TestProjectType>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
 	</PropertyGroup>
 	<PropertyGroup>
 		<Company>Roland Boon</Company>
-		<Copyright>Copyright © 2022</Copyright>
+		<Copyright>Copyright � 2022</Copyright>
 		<Description>Tests for expression logic.</Description>
 		<PackageProjectUrl>https://boonorg.com</PackageProjectUrl>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>

@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net9.0</TargetFramework>
     <NuspecFile>BoonOrg.Bfcs.nuspec</NuspecFile>
     <PackageId>BoonOrg.Bfcs</PackageId>
     <Version>1.7.0</Version>
@@ -8,4 +8,8 @@
     <Description>Packaging project for BoonOrg.Bfcs using a nuspec file.</Description>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
+  <Target Name="DeleteLocalPackage">
+    <Error Condition="'$(LocalPackagePath)' == ''" Text="The LocalPackagePath property must be specified." />
+    <Delete Files="$(LocalPackagePath)" />
+  </Target>
 </Project>

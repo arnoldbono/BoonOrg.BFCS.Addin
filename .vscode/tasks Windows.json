@@ -11,7 +11,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": []
@@ -59,7 +59,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -76,7 +76,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -94,7 +94,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -113,7 +113,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -131,7 +131,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -148,7 +148,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -167,7 +167,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -185,7 +185,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -203,7 +203,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -222,7 +222,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -240,7 +240,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -257,7 +257,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -275,7 +275,7 @@
         "-c",
         "Debug",
         "-p:Platform=x64",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [

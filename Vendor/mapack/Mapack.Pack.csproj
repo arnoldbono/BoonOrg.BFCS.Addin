@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <NuspecFile>Mapack.nuspec</NuspecFile>
     <PackageId>Mapack</PackageId>
     <Version>5.0.0</Version>

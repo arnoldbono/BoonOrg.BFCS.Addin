@@ -1,14 +1,14 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
         <OutputType>Library</OutputType>
         <RootNamespace>Mapack</RootNamespace>
         <AssemblyName>Mapack</AssemblyName>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net11.0</TargetFrameworks>
        </PropertyGroup>
   	<PropertyGroup>
 		<Company>Mapack</Company>
-		<Copyright>Copyright © 2022</Copyright>
+		<Copyright>Copyright � 2022</Copyright>
 		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
 		<Description>Mapack.</Description>
 		<NeutralLanguage>en</NeutralLanguage>

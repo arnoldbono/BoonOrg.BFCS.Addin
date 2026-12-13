@@ -24,23 +24,22 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": []
     },
     {
       "label": "delete LocalPackage Mapack",
-      "command": "cmd",
+      "problemMatcher": [],
+      "command": "dotnet",
       "type": "process",
       "args": [
-        "/c",
-        "${workspaceFolder}/../BoonOrg/DeletePackage.bat",
-        "Mapack",
-        "5.0.0",
-        "${workspaceFolder}/../BoonOrg/LocalPackages"
-      ],
-      "problemMatcher": []
+       "msbuild",
+       "${workspaceFolder}/pack/BoonOrg.Bfcs.Pack.csproj",
+       "-target:DeleteLocalPackage",
+       "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/Mapack.5.0.0.nupkg"
+      ]
     },
     {
       "label": "repack Mapack",
@@ -72,7 +71,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -89,7 +88,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -107,7 +106,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -126,7 +125,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -144,7 +143,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -161,7 +160,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -180,7 +179,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -198,7 +197,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -216,7 +215,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -235,7 +234,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -253,7 +252,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -270,7 +269,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -288,7 +287,7 @@
         "-c",
         "Debug",
         "-p:Platform=${input:platform}",
-        "-f:net8.0"
+        "-f:net11.0"
       ],
       "problemMatcher": "$msCompile",
       "dependsOn": [
@@ -309,16 +308,15 @@
     },
     {
       "label": "delete LocalPackage BoonOrg.Bfcs",
-      "command": "cmd",
+      "problemMatcher": [],
+      "command": "dotnet",
       "type": "process",
       "args": [
-        "/c",
-        "${workspaceFolder}/../BoonOrg/DeletePackage.bat",
-        "BoonOrg.Bfcs",
-        "1.6.0",
-        "${workspaceFolder}/../BoonOrg/LocalPackages"
-      ],
-      "problemMatcher": []
+       "msbuild",
+       "${workspaceFolder}/pack/BoonOrg.Bfcs.Pack.csproj",
+       "-target:DeleteLocalPackage",
+       "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Bfcs.1.7.0.nupkg"
+      ]
     },
     {
       "label": "repack BoonOrg.Bfcs",

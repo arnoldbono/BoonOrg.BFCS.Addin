@@ -1,4 +1,6 @@
-﻿// (c) 2023 Roland Boon
+#nullable enable
+
+// (c) 2023 Roland Boon
 
 using System;
 
@@ -17,23 +19,23 @@ namespace Bfcs.MathOperations.Domain
         private readonly IVectorLogic m_vectorLogic;
         private readonly Func<ITrajectory3D> m_trajectoryFunc;
         private readonly Func<IBezierCurve> m_bezierCurveFunc;
-        private readonly ITrimeshCreator m_trimeshCreator;
+        private readonly Func<ITrimeshCreator> m_trimeshCreatorFunc;
         private readonly ICircleToTrajectoryConverter m_converter;
 
         public TrajectoryToTrimeshConverter(IVectorLogic vectorLogic,
             Func<ITrajectory3D> trajectoryFunc,
             Func<IBezierCurve> bezierCurveFunc,
-            ITrimeshCreator trimeshCreator,
+            Func<ITrimeshCreator> trimeshCreatorFunc,
             ICircleToTrajectoryConverter converter)
         {
             m_vectorLogic = vectorLogic;
             m_trajectoryFunc = trajectoryFunc;
             m_bezierCurveFunc = bezierCurveFunc;
-            m_trimeshCreator = trimeshCreator;
+            m_trimeshCreatorFunc = trimeshCreatorFunc;
             m_converter = converter;
         }
 
-        public ITrimesh TrajectoryToTubularTrimesh(ITrajectory3D trajectory, double tubeRadius, int lengthMultiple, string name)
+        public ITrimesh? TrajectoryToTubularTrimesh(ITrajectory3D trajectory, double tubeRadius, int lengthMultiple, string name)
         {
             int trajectoryPointCount = trajectory.Count;
             if (trajectoryPointCount <= 1)
@@ -42,10 +44,8 @@ namespace Bfcs.MathOperations.Domain
                 return null;
             }
 
-            if (tubeRadius <= 0.0)
-            {
-                tubeRadius = 0.01;
-            }
+            tubeRadius = NormalizeTubeRadius(tubeRadius);
+            lengthMultiple = NormalizeLengthMultiple(lengthMultiple);
 
             var previousTrajectoryPoint = trajectory[0];
 
@@ -53,6 +53,7 @@ namespace Bfcs.MathOperations.Domain
             var tubeTrajectory1 = m_trajectoryFunc();
             var tubeTrajectory2 = m_trajectoryFunc();
             var lastUp = m_vectorLogic.GetCrossProduct(trajectory[0].Tangent, trajectory[1].Tangent);
+            var trimeshCreator = m_trimeshCreatorFunc();
 
             var stepSize = 0.0;
             var copyLastToFirst = false;
@@ -70,29 +71,105 @@ namespace Bfcs.MathOperations.Domain
                 // Initialize Bezier curve from a section between two trajectory points:
                 curve.SetPointsToControlPoints(stepSize, previousTrajectoryPoint, trajectoryPoint);
 
-                BezierCurveToTubularTrimesh(curve, tubeTrajectory1, tubeTrajectory2, tubeRadius, lengthMultiple, copyLastToFirst, lastUp);
+                BezierCurveToTubularTrimesh(curve, tubeTrajectory1, tubeTrajectory2, tubeRadius, lengthMultiple,
+                    copyLastToFirst, lastUp, trimeshCreator);
 
                 previousTrajectoryPoint = trajectoryPoint;
                 stepSize = 0.0;
                 copyLastToFirst = true;
             }
 
-            return m_trimeshCreator.Create(name);
+            return trimeshCreator.Create(name);
+        }
+
+        public ITrimesh TrajectoryToTubularTrimesh(ITrajectory3D trajectory, double tubeRadius, int lengthMultiple,
+            string name, ref TubeContinuation? continuation)
+        {
+            tubeRadius = NormalizeTubeRadius(tubeRadius);
+            lengthMultiple = NormalizeLengthMultiple(lengthMultiple);
+
+            var trajectoryPointCount = trajectory.Count;
+            if (continuation != null)
+            {
+                ValidateContinuation(trajectory, continuation, tubeRadius, lengthMultiple);
+            }
+
+            if (trajectoryPointCount <= 1)
+            {
+                return m_trimeshCreatorFunc().Create(name);
+            }
+
+            var resumePointIndex = continuation?.ResumePointIndex ?? 0;
+            var previousTrajectoryPoint = trajectory[resumePointIndex];
+            var curve = m_bezierCurveFunc();
+            var tubeTrajectory1 = m_trajectoryFunc();
+            var tubeTrajectory2 = m_trajectoryFunc();
+            var lastUp = continuation == null
+                ? m_vectorLogic.GetCrossProduct(trajectory[0].Tangent, trajectory[1].Tangent)
+                : continuation.LastUp.Clone();
+            var trimeshCreator = m_trimeshCreatorFunc();
+
+            if (continuation != null)
+            {
+                var tangent = previousTrajectoryPoint.Tangent;
+                foreach (var point in continuation.LastRing)
+                {
+                    tubeTrajectory2.CreateAndAdd(point.Clone(), tangent.Clone());
+                }
+            }
+
+            var stepSize = 0.0;
+            var copyLastToFirst = continuation != null;
+            var hasNewSections = false;
+            var lastProcessedPointIndex = resumePointIndex;
+
+            for (var trajectoryPointIndex = resumePointIndex + 1;
+                trajectoryPointIndex < trajectoryPointCount;
+                ++trajectoryPointIndex)
+            {
+                var trajectoryPoint = trajectory[trajectoryPointIndex];
+
+                stepSize += previousTrajectoryPoint.StepSize;
+                if (!trajectoryPoint.HasMarker(Marker.Step))
+                {
+                    continue;
+                }
+
+                curve.SetPointsToControlPoints(stepSize, previousTrajectoryPoint, trajectoryPoint);
+                BezierCurveToTubularTrimesh(curve, tubeTrajectory1, tubeTrajectory2, tubeRadius, lengthMultiple,
+                    copyLastToFirst, lastUp, trimeshCreator);
+
+                previousTrajectoryPoint = trajectoryPoint;
+                stepSize = 0.0;
+                copyLastToFirst = true;
+                hasNewSections = true;
+                lastProcessedPointIndex = trajectoryPointIndex;
+            }
+
+            var mesh = trimeshCreator.Create(name);
+            if (hasNewSections)
+            {
+                var lastRing = new IPoint[tubeTrajectory2.Count];
+                for (var i = 0; i < tubeTrajectory2.Count; ++i)
+                {
+                    lastRing[i] = tubeTrajectory2[i].Position.Clone();
+                }
+
+                continuation = new TubeContinuation(lastProcessedPointIndex, lastUp.Clone(), lastRing,
+                    tubeRadius, lengthMultiple);
+            }
+
+            return mesh;
         }
 
         private void BezierCurveToTubularTrimesh(IBezierCurve curve, ITrajectory3D tubeTrajectory1, ITrajectory3D tubeTrajectory2,
-            double radius, int lengthMultiple, bool copyLastToFirst, IVector lastUp)
+            double radius, int lengthMultiple, bool copyLastToFirst, IVector lastUp, ITrimeshCreator trimeshCreator)
         {
             int j = 0;
             if (copyLastToFirst)
             {
                 // The last control points from previous curve will be the first control points on this curve
                 j = 1;
-            }
-
-            if (lengthMultiple <= 1)
-            {
-                lengthMultiple = 5;
             }
 
             var length = curve.ComputeLength();
@@ -186,18 +263,51 @@ namespace Bfcs.MathOperations.Domain
                     n2.Scale(scale);
                     n4.Scale(scale);
 
-                    var i1 = m_trimeshCreator.AddVertex(p1, n1);
-                    var i2 = m_trimeshCreator.AddVertex(p2, n2);
-                    var i3 = m_trimeshCreator.AddVertex(p3, n3);
-                    var i4 = m_trimeshCreator.AddVertex(p4, n4);
+                    var i1 = trimeshCreator.AddVertex(p1, n1);
+                    var i2 = trimeshCreator.AddVertex(p2, n2);
+                    var i3 = trimeshCreator.AddVertex(p3, n3);
+                    var i4 = trimeshCreator.AddVertex(p4, n4);
 
-                    m_trimeshCreator.AddTriangle(i1, i2, i3);
-                    m_trimeshCreator.AddTriangle(i3, i2, i4);
+                    trimeshCreator.AddTriangle(i1, i2, i3);
+                    trimeshCreator.AddTriangle(i3, i2, i4);
                 }
 
-                m_trimeshCreator.UpdateIndexCheckForDuplicates();
+                trimeshCreator.UpdateIndexCheckForDuplicates();
 
                 circleOriginPrev = circleOrigin;
+            }
+        }
+
+        private static double NormalizeTubeRadius(double tubeRadius)
+        {
+            return tubeRadius <= 0.0 ? 0.01 : tubeRadius;
+        }
+
+        private static int NormalizeLengthMultiple(int lengthMultiple)
+        {
+            return lengthMultiple <= 1 ? 5 : lengthMultiple;
+        }
+
+        private static void ValidateContinuation(ITrajectory3D trajectory, TubeContinuation continuation,
+            double tubeRadius, int lengthMultiple)
+        {
+            if (continuation.Radius != tubeRadius || continuation.LengthMultiple != lengthMultiple)
+            {
+                throw new ArgumentException("Tube parameters differ from the continuation.", nameof(continuation));
+            }
+
+            if (continuation.ResumePointIndex < 0 || continuation.ResumePointIndex >= trajectory.Count ||
+                !trajectory[continuation.ResumePointIndex].HasMarker(Marker.Step))
+            {
+                throw new ArgumentException("The continuation point is not a valid step in this trajectory.",
+                    nameof(continuation));
+            }
+
+            if (continuation.LastUp == null || continuation.LastRing == null ||
+                continuation.LastRing.Length != kCircleControlPoints + 1 ||
+                Array.Exists(continuation.LastRing, point => point == null))
+            {
+                throw new ArgumentException("The continuation tube frame is invalid.", nameof(continuation));
             }
         }
     }

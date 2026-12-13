@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
   <metadata>
     <id>BoonOrg.Bfcs</id>
-    <version>1.6.0</version>
+    <version>1.7.0</version>
     <authors>Roland Boon</authors>
     <owners>BoonOrg</owners>
     <requireLicenseAcceptance>true</requireLicenseAcceptance>
@@ -20,32 +20,32 @@
     </dependencies>
   </metadata>
   <files>
-    <file src="../Bfcs.Expressions.Addin/bin/arm64/Debug/net8.0/Bfcs.Expressions.Addin.dll" target="lib\net8.0\Bfcs.Expressions.Addin.dll" />
-    <file src="../Bfcs.Expressions.Addin/bin/arm64/Debug/net8.0/Bfcs.Expressions.Addin.pdb" target="lib\net8.0\Bfcs.Expressions.Addin.pdb" />
-    <file src="../Bfcs.Expressions.Domain/bin/arm64/Debug/net8.0/Bfcs.Expressions.Domain.dll" target="lib\net8.0\Bfcs.Expressions.Domain.dll" />
-    <file src="../Bfcs.Expressions.Domain/bin/arm64/Debug/net8.0/Bfcs.Expressions.Domain.pdb" target="lib\net8.0\Bfcs.Expressions.Domain.pdb" />
-    <file src="../Bfcs.Expressions.Interfaces/bin/arm64/Debug/net8.0/Bfcs.Expressions.Interfaces.dll" target="lib\net8.0\Bfcs.Expressions.Interfaces.dll" />
-    <file src="../Bfcs.Expressions.Interfaces/bin/arm64/Debug/net8.0/Bfcs.Expressions.Interfaces.pdb" target="lib\net8.0\Bfcs.Expressions.Interfaces.pdb" />
-    <file src="../Bfcs.Expressions.Storage/bin/arm64/Debug/net8.0/Bfcs.Expressions.Storage.dll" target="lib\net8.0\Bfcs.Expressions.Storage.dll" />
-    <file src="../Bfcs.Expressions.Storage/bin/arm64/Debug/net8.0/Bfcs.Expressions.Storage.pdb" target="lib\net8.0\Bfcs.Expressions.Storage.pdb" />
+    <file src="../Bfcs.Expressions.Addin/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Addin.dll" target="lib\net8.0\Bfcs.Expressions.Addin.dll" />
+    <file src="../Bfcs.Expressions.Addin/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Addin.pdb" target="lib\net8.0\Bfcs.Expressions.Addin.pdb" />
+    <file src="../Bfcs.Expressions.Domain/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Domain.dll" target="lib\net8.0\Bfcs.Expressions.Domain.dll" />
+    <file src="../Bfcs.Expressions.Domain/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Domain.pdb" target="lib\net8.0\Bfcs.Expressions.Domain.pdb" />
+    <file src="../Bfcs.Expressions.Interfaces/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Interfaces.dll" target="lib\net8.0\Bfcs.Expressions.Interfaces.dll" />
+    <file src="../Bfcs.Expressions.Interfaces/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Interfaces.pdb" target="lib\net8.0\Bfcs.Expressions.Interfaces.pdb" />
+    <file src="../Bfcs.Expressions.Storage/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Storage.dll" target="lib\net8.0\Bfcs.Expressions.Storage.dll" />
+    <file src="../Bfcs.Expressions.Storage/bin/$platform$/Debug/net8.0/Bfcs.Expressions.Storage.pdb" target="lib\net8.0\Bfcs.Expressions.Storage.pdb" />
 	  <!-- -->
-    <file src="../Bfcs.MathObjects.Addin/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Addin.dll" target="lib\net8.0\Bfcs.MathObjects.Addin.dll" />
-    <file src="../Bfcs.MathObjects.Addin/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Addin.pdb" target="lib\net8.0\Bfcs.MathObjects.Addin.pdb" />
-    <file src="../Bfcs.MathObjects.Domain/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Domain.dll" target="lib\net8.0\Bfcs.MathObjects.Domain.dll" />
-    <file src="../Bfcs.MathObjects.Domain/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Domain.pdb" target="lib\net8.0\Bfcs.MathObjects.Domain.pdb" />
-    <file src="../Bfcs.MathObjects.Interfaces/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Interfaces.dll" target="lib\net8.0\Bfcs.MathObjects.Interfaces.dll" />
-    <file src="../Bfcs.MathObjects.Interfaces/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Interfaces.pdb" target="lib\net8.0\Bfcs.MathObjects.Interfaces.pdb" />
-    <file src="../Bfcs.MathObjects.Storage/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Storage.dll" target="lib\net8.0\Bfcs.MathObjects.Storage.dll" />
-    <file src="../Bfcs.MathObjects.Storage/bin/arm64/Debug/net8.0/Bfcs.MathObjects.Storage.pdb" target="lib\net8.0\Bfcs.MathObjects.Storage.pdb" />
+    <file src="../Bfcs.MathObjects.Addin/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Addin.dll" target="lib\net8.0\Bfcs.MathObjects.Addin.dll" />
+    <file src="../Bfcs.MathObjects.Addin/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Addin.pdb" target="lib\net8.0\Bfcs.MathObjects.Addin.pdb" />
+    <file src="../Bfcs.MathObjects.Domain/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Domain.dll" target="lib\net8.0\Bfcs.MathObjects.Domain.dll" />
+    <file src="../Bfcs.MathObjects.Domain/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Domain.pdb" target="lib\net8.0\Bfcs.MathObjects.Domain.pdb" />
+    <file src="../Bfcs.MathObjects.Interfaces/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Interfaces.dll" target="lib\net8.0\Bfcs.MathObjects.Interfaces.dll" />
+    <file src="../Bfcs.MathObjects.Interfaces/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Interfaces.pdb" target="lib\net8.0\Bfcs.MathObjects.Interfaces.pdb" />
+    <file src="../Bfcs.MathObjects.Storage/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Storage.dll" target="lib\net8.0\Bfcs.MathObjects.Storage.dll" />
+    <file src="../Bfcs.MathObjects.Storage/bin/$platform$/Debug/net8.0/Bfcs.MathObjects.Storage.pdb" target="lib\net8.0\Bfcs.MathObjects.Storage.pdb" />
 	  <!-- -->
-    <file src="../Bfcs.MathOperations.Addin/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Addin.dll" target="lib\net8.0\Bfcs.MathOperations.Addin.dll" />
-    <file src="../Bfcs.MathOperations.Addin/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Addin.pdb" target="lib\net8.0\Bfcs.MathOperations.Addin.pdb" />
-    <file src="../Bfcs.MathOperations.Domain/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Domain.dll" target="lib\net8.0\Bfcs.MathOperations.Domain.dll" />
-    <file src="../Bfcs.MathOperations.Domain/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Domain.pdb" target="lib\net8.0\Bfcs.MathOperations.Domain.pdb" />
-    <file src="../Bfcs.MathOperations.Interfaces/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Interfaces.dll" target="lib\net8.0\Bfcs.MathOperations.Interfaces.dll" />
-    <file src="../Bfcs.MathOperations.Interfaces/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Interfaces.pdb" target="lib\net8.0\Bfcs.MathOperations.Interfaces.pdb" />
-    <file src="../Bfcs.MathOperations.Logic/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Logic.dll" target="lib\net8.0\Bfcs.MathOperations.Logic.dll" />
-    <file src="../Bfcs.MathOperations.Logic/bin/arm64/Debug/net8.0/Bfcs.MathOperations.Logic.pdb" target="lib\net8.0\Bfcs.MathOperations.Logic.pdb" />
+    <file src="../Bfcs.MathOperations.Addin/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Addin.dll" target="lib\net8.0\Bfcs.MathOperations.Addin.dll" />
+    <file src="../Bfcs.MathOperations.Addin/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Addin.pdb" target="lib\net8.0\Bfcs.MathOperations.Addin.pdb" />
+    <file src="../Bfcs.MathOperations.Domain/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Domain.dll" target="lib\net8.0\Bfcs.MathOperations.Domain.dll" />
+    <file src="../Bfcs.MathOperations.Domain/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Domain.pdb" target="lib\net8.0\Bfcs.MathOperations.Domain.pdb" />
+    <file src="../Bfcs.MathOperations.Interfaces/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Interfaces.dll" target="lib\net8.0\Bfcs.MathOperations.Interfaces.dll" />
+    <file src="../Bfcs.MathOperations.Interfaces/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Interfaces.pdb" target="lib\net8.0\Bfcs.MathOperations.Interfaces.pdb" />
+    <file src="../Bfcs.MathOperations.Logic/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Logic.dll" target="lib\net8.0\Bfcs.MathOperations.Logic.dll" />
+    <file src="../Bfcs.MathOperations.Logic/bin/$platform$/Debug/net8.0/Bfcs.MathOperations.Logic.pdb" target="lib\net8.0\Bfcs.MathOperations.Logic.pdb" />
 	  <!-- -->
     <file src="../README.md" target="README.md" />
   </files>

@@ -17,8 +17,8 @@
     </dependencies>
   </metadata>
   <files>
-    <file src="Source/bin/arm64/Debug/net8.0/Mapack.pdb" target="lib/net8.0/Mapack.pdb" />
-    <file src="Source/bin/arm64/Debug/net8.0/Mapack.dll" target="lib/net8.0/Mapack.dll" />
+    <file src="Source/bin/$platform$/Debug/net8.0/Mapack.pdb" target="lib/net8.0/Mapack.pdb" />
+    <file src="Source/bin/$platform$/Debug/net8.0/Mapack.dll" target="lib/net8.0/Mapack.dll" />
 	  <!-- -->
     <file src="./README.md" target="readme.md" />
   </files>

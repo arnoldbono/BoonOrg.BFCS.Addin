@@ -36,6 +36,7 @@
         "-c",
         "Debug",
         "-p:Platform=arm64",
+        "-p:NuspecProperties=platform=arm64",
         "-o",
         "${workspaceFolder}/../../BoonOrg/LocalPackages"
       ],
@@ -306,10 +307,11 @@
       "type": "process",
       "args": [
         "pack",
-        "${workspaceFolder}/BoonOrg.Bfcs.Pack.csproj",
+        "${workspaceFolder}/pack/BoonOrg.Bfcs.Pack.csproj",
         "-c",
         "Debug",
         "-p:Platform=arm64",
+        "-p:NuspecProperties=platform=arm64",
         "-o",
         "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],

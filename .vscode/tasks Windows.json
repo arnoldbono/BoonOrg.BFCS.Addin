@@ -30,7 +30,7 @@
       "problemMatcher": []
     },
     {
-      "label": "repack Mapack",
+      "label": "pack Mapack",
       "command": "dotnet",
       "type": "process",
       "args": [
@@ -45,8 +45,16 @@
       ],
       "problemMatcher": [],
       "dependsOn": [
-        "delete LocalPackage Mapack",
-        "build Mapack"
+        "delete LocalPackage Mapack"
+      ]
+    },
+    {
+      "label": "repack Mapack",
+      "problemMatcher": [],
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "build Mapack",
+        "pack Mapack"
       ]
     },
     {
@@ -287,11 +295,25 @@
     },
     {
       "label": "build Bfcs",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/pack/BoonOrg.Bfcs.slnx",
+        "-c",
+        "Debug",
+        "-p:Platform=x64",
+        "-f:net11.0"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "pack Mapack after Bfcs build",
       "problemMatcher": [],
+      "dependsOrder": "sequence",
       "dependsOn": [
-        "build Bfcs.Expressions.Addin",
-        "build Bfcs.MathObjects.Addin",
-        "build Bfcs.MathOperations.Addin"
+        "build Bfcs",
+        "pack Mapack"
       ]
     },
     {
@@ -324,14 +346,12 @@
       "problemMatcher": [],
       "dependsOn": [
         "delete LocalPackage BoonOrg.Bfcs",
-        "repack Mapack",
-        "build Bfcs"
+        "pack Mapack after Bfcs build"
       ]
     },
     {
       "label": "build",
       "dependsOn": [
-        "repack Mapack",
         "repack BoonOrg.Bfcs"
       ],
       "problemMatcher": []

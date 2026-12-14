@@ -1,0 +1,23 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="arm64" />
+    <ProjectType>
+      <Platform Project="*" />
+    </ProjectType>
+  </Configurations>
+  <Project Path="..\Bfcs.Expressions.Addin\Bfcs.Expressions.Addin.csproj" />
+  <Project Path="..\Bfcs.Expressions.Domain\Bfcs.Expressions.Domain.csproj" />
+  <Project Path="..\Bfcs.Expressions.Interfaces\Bfcs.Expressions.Interfaces.csproj" />
+  <Project Path="..\Bfcs.Expressions.Storage\Bfcs.Expressions.Storage.csproj" />
+  <Project Path="..\Bfcs.Expressions.UnitTests\Bfcs.Expressions.UnitTests.csproj" />
+  <Project Path="..\Bfcs.MathObjects.Addin\Bfcs.MathObjects.Addin.csproj" />
+  <Project Path="..\Bfcs.MathObjects.Domain\Bfcs.MathObjects.Domain.csproj" />
+  <Project Path="..\Bfcs.MathObjects.Interfaces\Bfcs.MathObjects.Interfaces.csproj" />
+  <Project Path="..\Bfcs.MathObjects.Storage\Bfcs.MathObjects.Storage.csproj" />
+  <Project Path="..\Bfcs.MathOperations.Addin\Bfcs.MathOperations.Addin.csproj" />
+  <Project Path="..\Bfcs.MathOperations.Domain\Bfcs.MathOperations.Domain.csproj" />
+  <Project Path="..\Bfcs.MathOperations.Interfaces\Bfcs.MathOperations.Interfaces.csproj" />
+  <Project Path="..\Bfcs.MathOperations.Logic\Bfcs.MathOperations.Logic.csproj" />
+  <Project Path="..\Vendor\mapack\Source\Mapack.csproj" />
+</Solution>

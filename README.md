@@ -29,7 +29,7 @@ The solution also builds the expressions unit-test project; building it does not
 
 ```powershell
 dotnet pack .\Vendor\mapack\Mapack.Pack.csproj -c Debug -p:Platform=x64 -p:NuspecProperties=platform=x64 -o ..\BoonOrg\LocalPackages
-dotnet pack .\pack\BoonOrg.Bfcs.Pack.csproj -c Debug -p:Platform=x64 -p:NuspecProperties=platform=x64 -o ..\BoonOrg\LocalPackages
+dotnet pack .\pack\BoonOrg.Bfcs.Pack.csproj -c Debug -p:Platform=x64 -o ..\BoonOrg\LocalPackages
 ```
 
-Use the same platform for every command. If a consumer has a previously cached Mapack 5.0.0 package that differs from the newly packed version, ensure it restores the intended package.
+Use the same platform for every command. The BFCS pack project derives its nuspec platform from `Platform` unless `NuspecProperties` is explicitly supplied. Both nuspecs currently package Debug outputs. If a consumer has a previously cached Mapack 5.0.0 package that differs from the newly packed version, ensure it restores the intended package.

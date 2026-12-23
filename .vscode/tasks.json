@@ -337,7 +337,7 @@
        "msbuild",
        "${workspaceFolder}/pack/BoonOrg.Bfcs.Pack.csproj",
        "-target:DeleteLocalPackage",
-       "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Bfcs.1.7.0.nupkg"
+       "-property:LocalPackagePath=${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Bfcs.1.8.0.nupkg"
       ]
     },
     {

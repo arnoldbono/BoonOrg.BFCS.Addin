@@ -319,7 +319,7 @@
       "command": "rm",
       "args": [
         "-f",
-        "${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Bfcs.1.6.0.nupkg"
+        "${workspaceFolder}/../BoonOrg/LocalPackages/BoonOrg.Bfcs.1.8.0.nupkg"
       ],
       "problemMatcher": []
     },

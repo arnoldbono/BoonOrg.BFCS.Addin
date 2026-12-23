@@ -11,11 +11,11 @@ BoonOrg.Bfcs provides add-in modules for BFCS, including:
 
 The projects target `net11.0` and require the **.NET 11 SDK**. The runtime alone is not enough to build them. Check the selected SDK with `dotnet --version`; it should report version 11.x. The packaging project targets .NET 9, so its reference packs must also be available for restore.
 
-Restore also requires `BoonOrg.Core` 1.7.0. Make its NuGet package available through a configured NuGet source. Other dependencies are restored from the configured NuGet sources. Mapack is built from the vendored source as part of the BFCS solution; its 5.0.0 package is needed by consumers of the BFCS package.
+Restore also requires `BoonOrg.Core`. Make its NuGet package available through a configured NuGet source. Other dependencies are restored from the configured NuGet sources. Mapack is built from the vendored source as part of the BFCS solution; its 5.0.0 package is needed by consumers of the BFCS package.
 
 ### VS Code
 
-Run **Tasks: Run Task** and select **repack BoonOrg.Bfcs**, then choose `x64` or `arm64`. The task builds the BFCS solution, including Mapack, and creates both packages in `..\BoonOrg\LocalPackages`. It deletes the existing Mapack 5.0.0 and BoonOrg.Bfcs 1.7.0 packages from that folder before repacking.
+Run **Tasks: Run Task** and select **repack BoonOrg.Bfcs**, then choose `x64` or `arm64`. The task builds the BFCS solution, including Mapack, and creates both packages in `..\BoonOrg\LocalPackages`. It deletes the existing `Mapack` and `BoonOrg.Bfcs` packages from that folder before repacking.
 
 ### Command line
 

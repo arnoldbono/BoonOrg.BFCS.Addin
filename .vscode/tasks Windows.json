@@ -324,7 +324,7 @@
         "/c",
         "${workspaceFolder}/../BoonOrg/DeletePackage.bat",
         "BoonOrg.Bfcs",
-        "1.6.0",
+        "1.8.0",
         "${workspaceFolder}/../BoonOrg/LocalPackages"
       ],
       "problemMatcher": []
